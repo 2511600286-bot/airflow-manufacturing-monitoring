@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+.env
+.env.*
+
+logs/
+plugins/
+
+data/
+dags/data/*.csv
+
+postgres_data/
+metabase_data/
+
+.airflow/
